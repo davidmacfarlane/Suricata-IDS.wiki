@@ -17,12 +17,12 @@ Suricata
 To download Suricata and install the IDPS please enter the commands below and this will build and unpack the file that you previously download.
 
 VER=3.0 wget "http://www.openinfosecfoundation.org/download/suricata-$VER.tar.gz"  tar -xvzf "suricata-$VER.tar.gz"  cd "suricata-$VER"   
-You must now compile and install Suricata. (IPS mode)
 
+You must now compile and install Suricata. (IPS mode)
 ./configure --enable-nfqueue --prefix=/usr --sysconfdir=/etc --localstatedir=/var  After performing this command, follow on with the commands shown below in order to complete the installation 
 
 ./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var make sudo make install sudo ldconfig
-Basic setup of Suricata
+(Basic setup of Suricata In IDS Mode)
 
 The first step in setting up Suricata is creating a directory for Suricata to store all of its log information in. To do this you must enter the command shown below.
 
